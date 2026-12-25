@@ -1,16 +1,17 @@
 # SR Cash Book (Android)
 
-SR Cash Book is an offline tracker for money you lend, borrow and put into chit funds. Everyone you deal with is in one People list. You record whose money was lent to whom, at what monthly interest rate, and every payment. The app shows what is outstanding, how much interest has been earned, and what is due or overdue.
+SR Cash Book is an offline tracker for money your family lends, borrows and puts into chit funds. The Family tab lists only your family members; each one can lend out money, borrow money and hold chits. Outside borrowers and lenders are kept with their loans: the Loans list shows who took or gave each loan, and tapping a name opens their statement. You record whose money was lent to whom, at what monthly interest rate, and every payment. The app shows what is outstanding, how much interest has been earned, and what is due or overdue.
 
 It only keeps records. It never moves money, has no account or login, and does not send your data anywhere. Everything stays on the phone. You can back it up from Settings, or to your own Google Drive.
 
 - Interest in % per month (simple, compound, flat or none), interest-first auto split of payments
-- People profiles with call / WhatsApp, a shareable statement and a history of closed loans
+- Family: each family member's book (lent out by borrower, borrowed by lender, their chits, history); loans between family members
+- Outside borrowers and lenders: statement page with call / WhatsApp, a shareable statement and a history of closed loans
 - Extend, lend more, change rate or close a loan; yearly compounding of unpaid interest; promissory note photos
 - Chits: auction or fixed, monthly payments, taking the pot with commission, and a closing summary
 - Archive of completed loans and chits; light and dark themes
 - Due reminders: 2 days before and on the due date (9:00 AM)
-- Reports: lent vs recovered, by member, by borrower; CSV export; JSON backup and restore; optional app lock
+- Reports: lent vs recovered, by family member, by borrower; CSV export; JSON backup and restore; optional app lock
 
 This repository holds only the downloadable app. The source code is private.
 
@@ -27,7 +28,7 @@ To update later, install the newer APK over the old one; your data is kept. It i
 
 ## Screenshots
 
-| Home | Person | Loan |
+| Home | Family member | Loan |
 | --- | --- | --- |
 | ![Home](screenshots/01-home.png) | ![Member](screenshots/02-member-father.png) | ![Loan](screenshots/04-loan-detail.png) |
 | **Record payment** | **Borrower** | **Loans** |

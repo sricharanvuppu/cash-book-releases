@@ -13,7 +13,7 @@ This repository holds only the downloadable app. The source code is private.
 
 ## Install (sideload the APK)
 
-1. On your Android phone, open the [latest release](https://github.com/sricharanvuppu/cash-book-releases/releases/latest) and download `CashBook-v1.0.0.apk`.
+1. On your Android phone, open the [latest release](https://github.com/sricharanvuppu/cash-book-releases/releases/latest) and download the `CashBook-v…apk` file.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to **Install unknown apps** (Settings → Apps → Special app access → Install unknown apps).
 3. Tap **Install**, then **Open**. Allow notifications so due reminders can arrive.
 4. To try it with demo data: tap your avatar on Home → Settings → **Load sample data**.

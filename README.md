@@ -6,9 +6,9 @@ It only keeps records. It never moves money, has no account or login, and does n
 
 - Interest in % per month (simple, compound, flat or none), interest-first auto split of payments
 - Family: each family member's book (lent out by borrower, borrowed by lender, their chits, history); loans between family members
-- Outside borrowers and lenders: statement page with call / WhatsApp, a shareable statement and a history of closed loans
+- Contacts: everyone outside the family in one list (Loans → Contacts), with search by name or phone and what each owes; statement page with call / WhatsApp, a shareable statement and a history of closed loans
 - Extend, lend more, change rate or close a loan; yearly compounding of unpaid interest; promissory note photos
-- Chits: auction or fixed, monthly payments, taking the pot with commission, and a closing summary
+- Chits: each family member in their own colour; auction or fixed, monthly payments, taking the pot with commission, and a closing summary
 - Archive of completed loans and chits; light and dark themes
 - Due reminders: 2 days before and on the due date (9:00 AM)
 - Reports: lent vs recovered, by family member, by borrower; CSV export; JSON backup and restore; optional app lock

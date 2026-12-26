@@ -24,7 +24,7 @@ This repository holds only the downloadable app. The source code is private.
 
 Requirements: Android 7.0 or newer on a 64-bit (arm64) phone. Play Protect may warn because the app is not from the Play Store; choose **Install anyway**.
 
-To update later, install the newer APK over the old one; your data is kept. It is signed with the same key every time.
+To update later, install the newer APK over the old one; your data is kept. It is signed with the same key every time. The latest version is 1.1.3 (small-screen and keyboard fixes for Contacts and Chits).
 
 ## Screenshots
 
